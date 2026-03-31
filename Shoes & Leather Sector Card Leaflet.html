@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///C:/Users/GC/Downloads/shoes_leather_leaflet_design.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoes &amp; Leather Sector Card Leaflet</title>
+<style>
+  :root{
+    --navy:#17324d;
+    --blue:#245c8f;
+    --teal:#1e8c8a;
+    --sky:#dfeef7;
+    --sand:#f6f3ed;
+    --gold:#d79b33;
+    --text:#1d2733;
+    --muted:#5d6b79;
+    --line:#d7dde5;
+    --white:#ffffff;
+    --success:#dff4ea;
+    --warn:#fff4db;
+    --soft:#f7fafc;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color:var(--text);
+    background:#e9eef3;
+    line-height:1.4;
+  }
+
+  .sheet{
+    width:210mm;
+    min-height:297mm;
+    margin:10mm auto;
+    background:var(--white);
+    box-shadow:0 10px 30px rgba(0,0,0,.10);
+    position:relative;
+    overflow:hidden;
+    page-break-after:always;
+  }
+
+  .page{
+    padding:18mm 16mm 16mm 16mm;
+    position:relative;
+    min-height:297mm;
+  }
+
+  .topbar{
+    position:absolute;
+    left:0; right:0; top:0;
+    height:14mm;
+    background:linear-gradient(90deg,var(--navy),var(--blue) 60%,var(--teal));
+  }
+
+  .corner{
+    position:absolute;
+    width:70mm; height:70mm;
+    right:-25mm; top:6mm;
+    border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, rgba(255,255,255,.18), rgba(255,255,255,0) 60%);
+    border:1px solid rgba(255,255,255,.08);
+  }
+
+  .page-number{
+    position:absolute;
+    right:16mm;
+    bottom:10mm;
+    color:var(--muted);
+    font-size:10pt;
+    font-weight:600;
+  }
+
+  .kicker{
+    margin-top:6mm;
+    display:inline-block;
+    background:var(--sky);
+    color:var(--blue);
+    padding:4px 10px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:10pt;
+    letter-spacing:.3px;
+  }
+
+  h1{
+    margin:8mm 0 2mm;
+    font-size:28pt;
+    line-height:1.1;
+    color:var(--navy);
+  }
+
+  .subtitle{
+    color:var(--muted);
+    font-size:12pt;
+    max-width:145mm;
+    margin-bottom:6mm;
+  }
+
+  .grid-2{
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:8mm;
+  }
+
+  .grid-2-equal{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:7mm;
+  }
+
+  .grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:5mm;
+  }
+
+  .stat{
+    background:var(--soft);
+    border:1px solid var(--line);
+    border-top:4px solid var(--teal);
+    border-radius:14px;
+    padding:5mm;
+    min-height:28mm;
+  }
+
+  .stat .num{
+    font-size:18pt;
+    font-weight:800;
+    color:var(--navy);
+    margin-bottom:2px;
+  }
+
+  .stat .label{
+    font-size:10pt;
+    color:var(--muted);
+    font-weight:600;
+  }
+
+  .section-title{
+    margin:8mm 0 4mm;
+    font-size:15pt;
+    font-weight:800;
+    color:var(--navy);
+    padding-bottom:2mm;
+    border-bottom:2px solid var(--line);
+  }
+
+  .card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:6mm;
+  }
+
+  .card h3{
+    margin:0 0 3mm;
+    font-size:12.5pt;
+    color:var(--navy);
+  }
+
+  .bullets{
+    margin:0;
+    padding-left:5mm;
+  }
+
+  .bullets li{
+    margin:0 0 2.3mm;
+  }
+
+  .split-card{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0;
+    overflow:hidden;
+    border-radius:16px;
+    border:1px solid var(--line);
+  }
+
+  .split-card > div{
+    padding:6mm;
+  }
+
+  .split-card .left{
+    background:linear-gradient(180deg,#f7fbff,#eef6fd);
+    border-right:1px solid var(--line);
+  }
+
+  .split-card .right{
+    background:linear-gradient(180deg,#fffaf0,#fff5e2);
+  }
+
+  .split-card h3{
+    margin:0 0 3mm;
+    font-size:12pt;
+    color:var(--navy);
+  }
+
+  .highlight{
+    margin-top:7mm;
+    background:linear-gradient(135deg,var(--navy),var(--blue));
+    color:var(--white);
+    border-radius:18px;
+    padding:7mm 7mm 6mm;
+  }
+
+  .highlight h2{
+    margin:0 0 3mm;
+    font-size:15pt;
+  }
+
+  .highlight ul{
+    margin:0;
+    padding-left:5mm;
+  }
+
+  .highlight li{
+    margin-bottom:2mm;
+  }
+
+  .matrix{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:7mm;
+    margin-top:4mm;
+  }
+
+  .constraint{
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+    background:#fff;
+  }
+
+  .constraint .head{
+    padding:5mm 6mm;
+    background:linear-gradient(90deg,var(--navy),var(--blue));
+    color:#fff;
+  }
+
+  .constraint .head h3{
+    margin:0;
+    font-size:12.5pt;
+  }
+
+  .constraint .body{
+    padding:5mm 6mm;
+  }
+
+  .row{
+    display:grid;
+    grid-template-columns:34mm 1fr;
+    gap:4mm;
+    padding:2.5mm 0;
+    border-bottom:1px dashed #dfe5ec;
+  }
+
+  .row:last-child{border-bottom:none}
+  .label{
+    color:var(--muted);
+    font-weight:700;
+    font-size:9.7pt;
+  }
+  .value{
+    font-size:10pt;
+  }
+
+  .aaer{
+    display:flex;
+    gap:2mm;
+    flex-wrap:wrap;
+    margin-top:2mm;
+  }
+  .pill{
+    padding:1.2mm 3mm;
+    border-radius:999px;
+    font-size:8.7pt;
+    font-weight:800;
+    letter-spacing:.2px;
+    border:1px solid transparent;
+  }
+  .ok{background:var(--success); color:#186d46; border-color:#b8e5cf;}
+  .mid{background:var(--warn); color:#8a650b; border-color:#f0d99a;}
+  .low{background:#f1f4f7; color:#667789; border-color:#d7dde5;}
+
+  .mini-note{
+    margin-top:5mm;
+    background:#f8fafb;
+    border-left:5px solid var(--gold);
+    padding:4mm 5mm;
+    border-radius:10px;
+    font-size:10pt;
+  }
+
+  .deprioritized{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:6mm;
+  }
+
+  .small-card{
+    background:var(--soft);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:5mm;
+  }
+
+  .small-card h4{
+    margin:0 0 2mm;
+    font-size:11pt;
+    color:var(--navy);
+  }
+
+  .learning{
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    gap:8mm;
+    margin-top:6mm;
+  }
+
+  .insights{
+    background:linear-gradient(180deg,#fbfdff,#f4f8fb);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:6mm;
+  }
+
+  .insights li{ margin-bottom:2.7mm; }
+
+  .callout{
+    background:linear-gradient(180deg,#17324d,#214666);
+    color:#fff;
+    border-radius:18px;
+    padding:7mm;
+  }
+
+  .callout h3{
+    margin:0 0 3mm;
+    font-size:13pt;
+  }
+
+  .footer{
+    position:absolute;
+    left:16mm;
+    right:16mm;
+    bottom:9mm;
+    padding-top:3mm;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:9pt;
+    display:flex;
+    justify-content:space-between;
+  }
+
+  .legend{
+    display:flex;
+    gap:3mm;
+    flex-wrap:wrap;
+    margin:3mm 0 0;
+  }
+
+  @media print{
+    body{background:#fff}
+    .sheet{margin:0; box-shadow:none; width:210mm; min-height:297mm;}
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="sheet">
+  <div class="page">
+    <div class="topbar"></div>
+    <div class="corner"></div>
+    <div class="kicker">SECTOR CARD | CREATIVE INDUSTRIES</div>
+    <h1>Shoes &amp; Leather</h1>
+    <div class="subtitle">A concise summary focused on strategic rationale, implementation learning, and the forward pathway for MSD facilitation in the sector.</div>
+
+    <div class="section-title">1. Strategic Snapshot</div>
+    <div class="grid-4">
+      <div class="stat">
+        <div class="num">~299</div>
+        <div class="label">Firms in the sector</div>
+      </div>
+      <div class="stat">
+        <div class="num">~1,700</div>
+        <div class="label">Workers, mainly in Hebron</div>
+      </div>
+      <div class="stat">
+        <div class="num">20-25%</div>
+        <div class="label">Youth under 30</div>
+      </div>
+      <div class="stat">
+        <div class="num">2-7%</div>
+        <div class="label">Women’s participation in the sector</div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:7mm;">
+      <div class="card">
+        <h3>Sector at a glance</h3>
+        <ul class="bullets">
+          <li>Part of Palestine’s creative industries, with a strong production base in the Hebron cluster.</li>
+          <li>Sector is MSME-dominated, with a long history of production and craftsmanship.</li>
+          <li>Historically export-oriented, but currently more dependent on subcontracting to the Israeli market.</li>
+          <li>Important for employment and income generation, especially for MSMEs and youth.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Positioning for intervention</h3>
+        <ul class="bullets">
+          <li>Established productive capacity and accumulated know-how.</li>
+          <li>Competitive advantage in durability and craftsmanship.</li>
+          <li>Potential pathways in domestic B2C and selective export diversification.</li>
+          <li>Clear entry points for MSD around market access, digital marketing, and export readiness.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-title">2. Why This Sector? What Did We Learn?</div>
+    <div class="split-card">
+      <div class="left">
+        <h3>Why selected</h3>
+        <ul class="bullets">
+          <li>Strong production cluster and market identity.</li>
+          <li>Existing MSME base with potential to compete in direct market channels.</li>
+          <li>Visible scope for MSD interventions in access, competitiveness, and support services.</li>
+        </ul>
+      </div>
+      <div class="right">
+        <h3>Reality check / implementation learning</h3>
+        <ul class="bullets">
+          <li>Domestic B2C proved more viable than direct export expansion.</li>
+          <li>Only a limited number of firms are ready for sustained B2C engagement.</li>
+          <li>Main bottlenecks are product competitiveness, pricing, branding, and presentation.</li>
+          <li>High-cost export models such as Amazon remain feasible for very few firms only.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <h2>3. Strategic Direction</h2>
+      <ul>
+        <li><strong>Shift from expansion to depth:</strong> prioritise vertical scaling rather than simply increasing MSME numbers.</li>
+        <li><strong>Strengthen product competitiveness:</strong> pricing, branding, product-market fit, and conversion readiness.</li>
+        <li><strong>Develop support services:</strong> digital marketing, content creation, and fulfilment as part of the service ecosystem.</li>
+        <li><strong>Maintain selective export pathways:</strong> through intermediaries and export support services rather than direct MSME entry.</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <div>Shoes &amp; Leather Sector Card</div>
+      <div>Page 1</div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="sheet">
+  <div class="page">
+    <div class="topbar"></div>
+    <div class="corner"></div>
+    <div class="kicker">MSD ANALYSIS</div>
+    <h1 style="font-size:24pt;">Priority Systemic Constraints</h1>
+    <div class="subtitle">Each block shows the constraint, current system, future system, market incentives, and AAER logic.</div>
+
+    <div class="matrix">
+      <div class="constraint">
+        <div class="head"><h3>1. Domestic Market Access – Digital Marketing &amp; B2C</h3></div>
+        <div class="body">
+          <div class="row"><div class="label">Constraint</div><div class="value">MSMEs lack direct consumer access and have weak digital marketing and branding capabilities.</div></div>
+          <div class="row"><div class="label">Current system</div><div class="value">Sales mainly via Israeli buyers and local intermediaries; direct B2C remains limited.</div></div>
+          <div class="row"><div class="label">What fails</div><div class="value">Low visibility and weak conversion to sales despite access to platforms; presentation and pricing remain weak.</div></div>
+          <div class="row"><div class="label">Future system</div><div class="value">MSMEs engage more directly in B2C with support from platforms and providers offering content, promotion, and fulfilment.</div></div>
+          <div class="row"><div class="label">Who will do/pay</div><div class="value">Platforms and service providers deliver services; costs recovered through commissions and service fees.</div></div>
+          <div class="row"><div class="label">Will–skill</div><div class="value">MSMEs: Moderate will / low skill. Providers: moderate-high will / developing skill.</div></div>
+          <div class="row"><div class="label">AAER</div>
+            <div class="value">
+              <div class="aaer">
+                <span class="pill ok">Adopt</span>
+                <span class="pill ok">Adapt</span>
+                <span class="pill low">Expand</span>
+                <span class="pill low">Respond</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="constraint">
+        <div class="head"><h3>2. Access to Export Markets – Aggregation &amp; Export Readiness</h3></div>
+        <div class="body">
+          <div class="row"><div class="label">Constraint</div><div class="value">MSMEs have low export readiness, limited market intelligence, and weak compliance capacity.</div></div>
+          <div class="row"><div class="label">Current system</div><div class="value">Exports remain dominated by intermediaries; firms hold little control over the wider value chain.</div></div>
+          <div class="row"><div class="label">What fails</div><div class="value">Export markets are not diversified and entry to global channels is costly, complex, and risky.</div></div>
+          <div class="row"><div class="label">Future system</div><div class="value">Selective export facilitated through aggregators, intermediaries, and export support services such as export managers.</div></div>
+          <div class="row"><div class="label">Who will do/pay</div><div class="value">Aggregators and export service providers shoulder channel development; MSMEs gradually invest as readiness improves.</div></div>
+          <div class="row"><div class="label">Will–skill</div><div class="value">MSMEs: moderate will / low skill. Aggregators: emerging will / required skill base.</div></div>
+          <div class="row"><div class="label">AAER</div>
+            <div class="value">
+              <div class="aaer">
+                <span class="pill ok">Adopt</span>
+                <span class="pill mid">Adapt</span>
+                <span class="pill low">Expand</span>
+                <span class="pill low">Respond</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="constraint">
+        <div class="head"><h3>3. Quality Standards &amp; Technical Regulations</h3></div>
+        <div class="body">
+          <div class="row"><div class="label">Constraint</div><div class="value">Weak enforcement of technical regulations and persistent unfair competition from low-quality imports.</div></div>
+          <div class="row"><div class="label">Current system</div><div class="value">Standards exist but compliance and enforcement remain inconsistent.</div></div>
+          <div class="row"><div class="label">What fails</div><div class="value">Quality upgrading is discouraged by distorted competition and limited market incentives for compliance.</div></div>
+          <div class="row"><div class="label">Future system</div><div class="value">Improved awareness, stronger institutional coordination, and more credible compliance pathways.</div></div>
+          <div class="row"><div class="label">Who will do/pay</div><div class="value">Standards institutions and sector actors drive awareness and application; MSMEs respond where enforcement becomes meaningful.</div></div>
+          <div class="row"><div class="label">Will–skill</div><div class="value">Regulators: moderate will / existing but constrained skill. MSMEs: conditional will.</div></div>
+          <div class="row"><div class="label">AAER</div>
+            <div class="value">
+              <div class="aaer">
+                <span class="pill ok">Adopt</span>
+                <span class="pill low">Adapt</span>
+                <span class="pill low">Expand</span>
+                <span class="pill low">Respond</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="constraint">
+        <div class="head"><h3>4. R&amp;D and Innovation</h3></div>
+        <div class="body">
+          <div class="row"><div class="label">Constraint</div><div class="value">Weak linkages between MSMEs and research actors, with limited uptake of improved practices.</div></div>
+          <div class="row"><div class="label">Current system</div><div class="value">Applied research is minimal and industry–research collaboration remains thin.</div></div>
+          <div class="row"><div class="label">What fails</div><div class="value">Innovation incentives are low and MSMEs rarely invest in testing or upgrading beyond immediate need.</div></div>
+          <div class="row"><div class="label">Future system</div><div class="value">Research outputs are disseminated more effectively and incentives for adoption become clearer.</div></div>
+          <div class="row"><div class="label">Who will do/pay</div><div class="value">Research actors generate knowledge; uptake depends on whether MSMEs perceive business value.</div></div>
+          <div class="row"><div class="label">Will–skill</div><div class="value">MSMEs: low-moderate will / limited skill. Research actors: present will / moderate skill.</div></div>
+          <div class="row"><div class="label">AAER</div>
+            <div class="value">
+              <div class="aaer">
+                <span class="pill low">Adopt</span>
+                <span class="pill low">Adapt</span>
+                <span class="pill low">Expand</span>
+                <span class="pill mid">Respond</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>Shoes &amp; Leather Sector Card</div>
+      <div>Page 2</div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="sheet">
+  <div class="page">
+    <div class="topbar"></div>
+    <div class="corner"></div>
+    <div class="kicker">LEARNING &amp; IMPLICATIONS</div>
+    <h1 style="font-size:24pt;">System Boundaries, Learning, and Programme Direction</h1>
+    <div class="subtitle">This section shows what is intentionally not prioritised, what has been learned, and how this informs future programme design.</div>
+
+    <div class="section-title">4. Other Supporting Functions – De-prioritised</div>
+    <div class="deprioritized">
+      <div class="small-card">
+        <h4>Finance</h4>
+        <div>Not prioritised here because it is already addressed by other programmes.</div>
+      </div>
+      <div class="small-card">
+        <h4>Machinery Upgrade</h4>
+        <div>High-cost intervention with limited systemic return and weaker prospects for broad-scale change.</div>
+      </div>
+      <div class="small-card">
+        <h4>Logistics</h4>
+        <div>Only partially prioritised and treated through aggregation and fulfilment functions rather than as a standalone track.</div>
+      </div>
+    </div>
+
+    <div class="learning">
+      <div class="insights">
+        <h3 style="margin-top:0;color:var(--navy);font-size:13pt;">5. Key Systemic Learning</h3>
+        <ul class="bullets">
+          <li>Market access alone is not sufficient; <strong>product competitiveness is the more binding constraint</strong>.</li>
+          <li>The sector offers only limited room for broad horizontal scaling; therefore the programme should prioritise <strong>depth over breadth</strong>.</li>
+          <li>Export pathways are more viable through <strong>intermediated channels</strong> than through direct MSME entry into complex global platforms.</li>
+          <li>Platform models should prioritise <strong>light digital marketing approaches</strong> rather than complex e-commerce and fulfilment systems.</li>
+          <li>The programme should remain <strong>facilitative and selective</strong>, strengthening market functions rather than pushing scale where incentives are weak.</li>
+        </ul>
+      </div>
+
+      <div class="callout">
+        <h3>6. Programme Implications</h3>
+        <ul class="bullets">
+          <li>Invest in light digital marketing approaches rather than complex e-commerce and fulfilment systems, until the context allows and incentives for e-commerce are stronger.</li>
+          <li>Focus on awareness raising and behavioural change, not only at MSME level but also at customer level to stimulate demand for local products and e-commerce purchases.</li>
+          <li>Use export routes selectively through capable intermediaries.</li>
+          <li>De-prioritise areas that require strong commitment from local authorities, where incentives and capacity are currently limited (e.g., quality standards enforcement, decent employment, formalisation).</li>
+          <li>Treat this sector as a learning base for replication in other sectors.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-title">7. Final Scalability Statement</div>
+    <div class="card" style="background:linear-gradient(180deg,#fffdf8,#fff8eb); border-left:6px solid var(--gold);">
+      <h3>Recommended for Future</h3>
+      <div style="font-size:11pt;">
+        Scalability in the footwear and leather sector is constrained by a relatively limited pool of firms that are ready to compete effectively in direct consumer channels. As a result, the programme will prioritise <strong>depth of impact</strong> through improved competitiveness, light digital marketing approaches, and demand stimulation, rather than pursuing broad expansion in MSME numbers or complex e-commerce models at this stage.
+      </div>
+    </div>
+
+    <div class="section-title">8. Visual Legend</div>
+    <div class="legend">
+      <span class="pill ok">Strong / active</span>
+      <span class="pill mid">Developing / conditional</span>
+      <span class="pill low">Low / constrained</span>
+    </div>
+
+    <div class="footer">
+      <div>Shoes &amp; Leather Sector Card</div>
+      <div>Page 3</div>
+    </div>
+  </div>
+</div>
+
+
+
+</body></html>
